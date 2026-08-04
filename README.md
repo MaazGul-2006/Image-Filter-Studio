@@ -52,7 +52,7 @@ This project provides a robust, pipeline-based image filtering environment with 
 ## 🏗️ How to Build
 
 1. **Clone the repository:**
-`git clone https://github.com/your-username/image-filter-studio.git`
+`git clone https://github.com/MaazGul-2006/image-filter-studio.git`
 2. **Compile the code:**
 `make`
 3. **Run the application:**
